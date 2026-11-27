@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simon Lespérance</title>
+  <meta name="description" content="Simon Lespérance : étudiant au baccalauréat en informatique (profil Honor) à l'UQAM, sûreté et sécurité de l'IA, IA vérifiable et inférence de LLM.">
+  <link rel="alternate" hreflang="en" href="../">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+
+  <header>
+    <a class="lang" href="../" lang="en">English</a>
+    <h1>Simon Lespérance</h1>
+    <p class="role">Informatique et génie logiciel · Sûreté et sécurité de l’IA · Cybersécurité<br>Montréal, QC</p>
+    <ul class="links">
+      <li><a href="mailto:simon.lesperance@live.ca">simon.lesperance@live.ca</a></li>
+      <li><a href="https://github.com/simon-lesperance">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/simon-lesperance">LinkedIn</a></li>
+    </ul>
+  </header>
+
+  <section id="profil">
+    <h2>Profil</h2>
+    <p>
+      Finissant au baccalauréat en informatique et génie logiciel (profil Honor) à l’UQAM, je souhaite
+      poursuivre à la maîtrise de recherche en sûreté et sécurité de l’IA. Mon parcours allie la recherche sur
+      la génération de code par les grands modèles de langage, le développement logiciel professionnel et une
+      pratique régulière des compétitions de cybersécurité. Je souhaite contribuer à rendre les systèmes d’IA
+      plus fiables, vérifiables et sécuritaires.
+    </p>
+  </section>
+
+  <section id="recherche">
+    <h2>Recherche</h2>
+    <div class="item">
+      <h3>Chercheur étudiant (premier cycle), UQAM</h3>
+      <p class="meta">Été 2026 · Direction : Pr Florent Avellaneda</p>
+      <ul class="points">
+        <li>Génération de code par grands modèles de langage guidée par une recherche arborescente Monte-Carlo
+          (MCTS), axée sur la fiabilité des signaux de vérification qui guident la recherche.</li>
+        <li>Article soumis comme premier auteur à une conférence internationale, en cours d’évaluation (double insu).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Projets</h2>
+
+    <div class="item">
+      <h3><a href="https://github.com/simon-lesperance/myriad">Myriad</a><span class="badge">Projet gagnant</span></h3>
+      <p class="meta">Inférence de LLM pair-à-pair sur des GPU grand public · Octobre 2026</p>
+      <p>
+        Répartit un grand modèle de langage ouvert (Gemma 4 31B), couche par couche, sur des GPU grand public
+        situés dans différentes régions, sans qu’aucune machine n’ait à l’héberger seule. Le client propose des
+        jetons avec un petit modèle local et l’essaim les vérifie en un seul aller-retour réseau : la génération
+        est 1,76× plus rapide avec des pairs à Montréal et en Suède, avec une sortie identique bit pour bit à
+        Hugging Face Transformers. Des reçus de travail signés donnent priorité aux pairs qui fournissent du
+        calcul. Gagnant du prix Meilleur projet d’IA open source au MLH Hacktoberfest Hack Day Montréal x AGEEI,
+        réalisé seul en une journée.
+      </p>
+      <ul class="tags"><li>Python</li><li>PyTorch</li><li>Inférence distribuée</li><li>Décodage spéculatif</li></ul>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/simon-lesperance/verinode">Verinode</a></h3>
+      <p class="meta">Graphe de connaissances vérifiable pour une IA auditable · En cours</p>
+      <p>
+        Graphe de connaissances explicite où chaque fait porte ses sources, un score de confiance et ses
+        dépendances, afin de vérifier les réponses d’un LLM affirmation par affirmation à partir de connaissances
+        auditables. Propagation de la confiance, détection de contradictions, recherche hybride (BM25,
+        plongements, reclassement par cross-encoder) et vérification d’affirmations, avec de premières
+        expériences à petite échelle sur la résistance aux contextes empoisonnés.
+      </p>
+      <ul class="tags"><li>Python</li><li>Graphes de connaissances</li><li>Vérification de LLM</li><li>Recherche hybride</li></ul>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/simon-lesperance/QualifierCoveo2027">Qualification Coveo Blitz 2027</a></h3>
+      <p class="meta">Agent d’IA pour un jeu de stratégie à un joueur · Novembre 2026</p>
+      <p>
+        Portage en C++ du moteur de jeu pour une simulation rapide, au service d’un agent par recherche
+        arborescente Monte-Carlo guidé par de petits réseaux de neurones entraînés à imiter une recherche qui
+        connaît l’information cachée.
+      </p>
+      <ul class="tags"><li>C++</li><li>Python</li><li>MCTS</li><li>Apprentissage par imitation</li></ul>
+    </div>
+  </section>
+
+  <section id="competitions">
+    <h2>Compétitions et engagement</h2>
+    <table>
+      <tr><td class="when">2026</td><td><strong>Gagnant, Meilleur projet d’IA open source</strong>, MLH Hacktoberfest Hack Day Montréal x AGEEI (<a href="https://github.com/simon-lesperance/myriad">Myriad</a>)</td></tr>
+      <tr><td class="when">2025 – 2026</td><td>Coveo Blitz, compétition de programmation d’agents : <a href="https://github.com/simon-lesperance/Coveo-Blitz-2026">qualification 2026</a> (en équipe) et <a href="https://github.com/simon-lesperance/QualifierCoveo2027">qualification 2027</a></td></tr>
+      <tr><td class="when">2025 – auj.</td><td>Compétitions CTF : NorthSec, Hackfest, PolyPwn, CS Games. Sécurité de l’IA (injection de prompt visant des assistants et agents fondés sur des LLM), exploitation binaire, rétro-ingénierie, cryptanalyse, sécurité web</td></tr>
+      <tr><td class="when">2025 – auj.</td><td>Membre, Club de cybersécurité de l’UQAM</td></tr>
+    </table>
+  </section>
+
+  <section id="formation">
+    <h2>Formation</h2>
+    <div class="item">
+      <h3>Baccalauréat en informatique et génie logiciel, Université du Québec à Montréal</h3>
+      <p class="meta">2024 – été 2027 (prévu) · Profil Honor · Moyenne 4,1 / 4,3</p>
+      <p>Admis à deux cours de cycles supérieurs dans le cadre du profil Honor : INF7370 Apprentissage automatique et INF8810 Traitement et analyse des données massives.</p>
+    </div>
+    <div class="item">
+      <h3>AEC, Programmation de jeux vidéo, Collège de Bois-de-Boulogne</h3>
+      <p class="meta">2020 – 2022</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Expérience</h2>
+    <table>
+      <tr><td class="when">2023 – 2024</td><td><strong>Testeur en certification (réalité virtuelle)</strong>, Keywords Studios. Tests de conformité de jeux en réalité virtuelle avant leur mise en marché ; outils internes de gestion des sauvegardes, de mesure de performance et de tests de régression.</td></tr>
+      <tr><td class="when">2022</td><td><strong>Programmeur (stage)</strong>, Studio Folklore. Prototypage et optimisation des systèmes de physique et de vol ; conversion de scripts visuels en C++.</td></tr>
+      <tr><td class="when">2017 – 2020</td><td><strong>Gérant des bars</strong>, Four Seasons Montréal (équipe d’ouverture) ; auparavant Ritz-Carlton Montréal.</td></tr>
+    </table>
+  </section>
+
+  <footer>Dernière mise à jour : novembre 2026</footer>
+
+</main>
+</body>
+</html>

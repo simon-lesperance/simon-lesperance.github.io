@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simon Lespérance</title>
+  <meta name="description" content="Simon Lespérance: Honours computer science student at UQAM working on AI safety and security, verifiable AI and LLM inference.">
+  <link rel="alternate" hreflang="fr" href="fr/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <header>
+    <a class="lang" href="fr/" lang="fr">Français</a>
+    <h1>Simon Lespérance</h1>
+    <p class="role">Computer Science &amp; Software Engineering · AI Safety &amp; Security · Cybersecurity<br>Montréal, QC</p>
+    <ul class="links">
+      <li><a href="mailto:simon.lesperance@live.ca">simon.lesperance@live.ca</a></li>
+      <li><a href="https://github.com/simon-lesperance">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/simon-lesperance">LinkedIn</a></li>
+    </ul>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      I'm a final-year Honours student in Computer Science and Software Engineering at UQAM, planning a
+      research master's degree in AI safety and security. My background combines research on code
+      generation by large language models, professional software development and regular practice in
+      cybersecurity competitions. I want to help make AI systems more reliable, verifiable and secure.
+    </p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <div class="item">
+      <h3>Undergraduate Researcher, UQAM</h3>
+      <p class="meta">Summer 2026 · Supervisor: Prof. Florent Avellaneda</p>
+      <ul class="points">
+        <li>Code generation with large language models guided by Monte Carlo Tree Search, focused on the
+          reliability of the verification signals that guide the search.</li>
+        <li>First-author paper submitted to an international conference, under double-blind review.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="item">
+      <h3><a href="https://github.com/simon-lesperance/myriad">Myriad</a><span class="badge">Hackathon winner</span></h3>
+      <p class="meta">Peer-to-peer LLM inference across consumer GPUs · October 2026</p>
+      <p>
+        Splits a large open-weight language model (Gemma 4 31B) by layers across consumer GPUs in different
+        regions, so no single machine has to host it. The client drafts tokens with a small local model and the
+        swarm verifies them in one network round trip: generation runs 1.76× faster with peers in Montréal and
+        Sweden, with output bit-identical to Hugging Face Transformers. Signed work receipts give priority to
+        peers that contribute compute. Winner of Best Open-Source AI Project at MLH Hacktoberfest Hack Day
+        Montréal x AGEEI, built solo in one day.
+      </p>
+      <ul class="tags"><li>Python</li><li>PyTorch</li><li>Distributed inference</li><li>Speculative decoding</li></ul>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/simon-lesperance/verinode">Verinode</a></h3>
+      <p class="meta">Verifiable knowledge graph for auditable AI · Ongoing</p>
+      <p>
+        An explicit knowledge graph in which every fact carries its sources, a confidence score and its
+        dependencies, so that LLM outputs can be checked claim by claim against auditable knowledge. Includes
+        confidence propagation, contradiction detection, hybrid retrieval (BM25, embeddings, cross-encoder
+        re-ranking) and claim verification, with early small-scale experiments on resistance to poisoned context.
+      </p>
+      <ul class="tags"><li>Python</li><li>Knowledge graphs</li><li>LLM verification</li><li>Hybrid retrieval</li></ul>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/simon-lesperance/QualifierCoveo2027">Coveo Blitz 2027 qualifier</a></h3>
+      <p class="meta">AI agent for a single-player strategy game · November 2026</p>
+      <p>
+        A C++ port of the game engine for fast simulation, driving a Monte Carlo Tree Search bot guided by small
+        neural networks trained to imitate a search that knows the hidden information.
+      </p>
+      <ul class="tags"><li>C++</li><li>Python</li><li>MCTS</li><li>Imitation learning</li></ul>
+    </div>
+  </section>
+
+  <section id="competitions">
+    <h2>Competitions &amp; involvement</h2>
+    <table>
+      <tr><td class="when">2026</td><td><strong>Winner, Best Open-Source AI Project</strong>, MLH Hacktoberfest Hack Day Montréal x AGEEI (<a href="https://github.com/simon-lesperance/myriad">Myriad</a>)</td></tr>
+      <tr><td class="when">2025 – 2026</td><td>Coveo Blitz, AI agent programming competition: <a href="https://github.com/simon-lesperance/Coveo-Blitz-2026">2026 qualifier</a> (team) and <a href="https://github.com/simon-lesperance/QualifierCoveo2027">2027 qualifier</a></td></tr>
+      <tr><td class="when">2025 – now</td><td>CTF competitions: NorthSec, Hackfest, PolyPwn, CS Games. AI security (prompt injection against LLM assistants and agents), binary exploitation, reverse engineering, cryptanalysis, web security</td></tr>
+      <tr><td class="when">2025 – now</td><td>Member, UQAM Cybersecurity Club</td></tr>
+    </table>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <h3>B.Sc. Computer Science and Software Engineering, Université du Québec à Montréal</h3>
+      <p class="meta">2024 – Summer 2027 (expected) · Honours profile · GPA 4.1 / 4.3</p>
+      <p>Admitted to two graduate courses through the Honours profile: INF7370 Machine Learning and INF8810 Big Data Processing and Analysis.</p>
+    </div>
+    <div class="item">
+      <h3>AEC (College Diploma), Video Game Programming, Collège de Bois-de-Boulogne</h3>
+      <p class="meta">2020 – 2022</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <table>
+      <tr><td class="when">2023 – 2024</td><td><strong>Certification Tester (VR)</strong>, Keywords Studios. Compliance testing of VR games before release; built internal tools for save-file management, performance measurement and regression testing.</td></tr>
+      <tr><td class="when">2022</td><td><strong>Programmer (internship)</strong>, Studio Folklore. Prototyped and optimized physics and flight systems; converted visual scripts to C++.</td></tr>
+      <tr><td class="when">2017 – 2020</td><td><strong>Bar Manager</strong>, Four Seasons Montréal (opening team); previously Ritz-Carlton Montréal.</td></tr>
+    </table>
+  </section>
+
+  <footer>Last updated November 2026</footer>
+
+</main>
+</body>
+</html>
